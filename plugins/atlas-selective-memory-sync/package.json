@@ -1,0 +1,7 @@
+{
+  "name": "atlas-selective-memory-sync",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {}
+}

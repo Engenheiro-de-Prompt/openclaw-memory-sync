@@ -1,0 +1,46 @@
+{
+  "id": "atlas-selective-memory-sync",
+  "name": "Atlas Selective Memory Sync",
+  "description": "Minimal selective cross-Atlas memory: capture current message into a shared SQLite ledger and inject only top-k bounded facts before prompt build.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "currentAgent": {
+        "type": "string",
+        "default": "atlas"
+      },
+      "ledgerPath": {
+        "type": "string",
+        "default": "/home/ubuntu/.openclaw-shared/atlas-selective-memory/ledger.sqlite3"
+      },
+      "namespace": {
+        "type": "string",
+        "default": "user:demo/project:atlas-selective-memory"
+      },
+      "topK": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5,
+        "default": 3
+      },
+      "tokenLimit": {
+        "type": "integer",
+        "minimum": 20,
+        "maximum": 180,
+        "default": 100
+      },
+      "captureEnabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  }
+}

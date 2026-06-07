@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+ledger.sqlite3
+*.sqlite3
+*.db
+.env
+secrets/
